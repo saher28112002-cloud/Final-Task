@@ -1,0 +1,142 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 25px 5%;
+    background-color: #f2f6fa;
+    color: #263746;
+    font-family: Tahoma, Arial, sans-serif;
+    font-size: 17px;
+    line-height: 1.9;
+}
+
+
+
+h1 {
+    background: linear-gradient(135deg, #17324d, #168b86);
+    color: white;
+    text-align: center;
+    padding: 28px;
+    border-radius: 16px;
+    font-size: 32px;
+}
+
+
+h2 {
+    color: #17324d;
+    background-color: #e2f1ef;
+    border-right: 5px solid #168b86;
+    border-radius: 8px;
+    padding: 10px 15px;
+    margin-top: 30px;
+    font-size: 23px;
+}
+
+
+p {
+    background-color: white;
+    padding: 16px 20px;
+    border-radius: 10px;
+    margin: 15px auto;
+    box-shadow: 0 3px 12px rgba(23, 50, 77, 0.06);
+    text-align: right;
+}
+
+
+
+img {
+    display: block;
+    max-width: 100%;
+    height: auto;
+    margin: 20px auto;
+    border-radius: 12px;
+    box-shadow: 0 5px 16px rgba(23, 50, 77, 0.12);
+}
+
+
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: white;
+    margin-top: 15px;
+}
+
+th, td {
+    border: 1px solid #d4e1e7;
+    padding: 12px;
+    text-align: center;
+}
+
+th {
+    background-color: #17324d;
+    color: white;
+}
+
+tr:nth-child(even) {
+    background-color: #eef6f5;
+}
+
+
+
+ul {
+    background-color: white;
+    padding: 18px 42px;
+    border-radius: 10px;
+}
+
+li {
+    margin: 8px 0;
+}
+
+a {
+    color: #087d78;
+    text-decoration: none;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+
+
+.welcome-button {
+    display: block;
+    margin: 20px auto;
+    padding: 12px 25px;
+    border: none;
+    border-radius: 9px;
+    background-color: #168b86;
+    color: white;
+    font-size: 17px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.welcome-button:hover {
+    background-color: #17324d;
+}
+
+
+
+@media (max-width: 600px) {
+    body {
+        padding: 15px 4%;
+        font-size: 15px;
+    }
+
+    h1 {
+        font-size: 24px;
+    }
+
+    h2 {
+        font-size: 19px;
+    }
+
+    th, td {
+        padding: 8px 5px;
+        font-size: 14px;
+    }
+}
